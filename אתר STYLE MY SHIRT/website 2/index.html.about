@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="he">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>אודות - חולצות בעיצוב אישי</title>
+    <link rel="stylesheet" href="style.css"> <!-- שימוש בקובץ CSS משותף -->
+</head>
+<body>
+    <header>
+        <h1>אודות החברה</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">דף הבית</a></li>
+                <li><a href="about.html">אודות</a></li>
+                <li><a href="index.html#products">חולצות</a></li>
+                <li><a href="index.html#contact">צור קשר</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section id="about">
+        <div style="padding: 2rem; max-width: 800px; margin: 0 auto; text-align: center;">
+            <h2>אודות החברה שלנו</h2>
+            <p>
+                אנו בחברת "חולצות בעיצוב אישי" מתמחים בעיצוב והדפסה על חולצות, קפוצ'ונים, כובעים ועוד. 
+                עם ניסיון של מעל 10 שנים, אנו מחויבים להעניק ללקוחותינו מוצרים איכותיים, שירות מקצועי, 
+                ומענה אישי לכל צורך.
+            </p>
+            <p>
+                חזון החברה שלנו הוא לספק ללקוחותינו דרך לבטא את עצמם בעזרת עיצובים מותאמים אישית, תוך שימוש בחומרים ידידותיים לסביבה ושמירה על איכות גבוהה.
+            </p>
+            <p>
+                המוצרים שלנו מתאימים לאירועים, קבוצות, ארגונים או כל אדם המעוניין בביטוי אישי באמצעות ביגוד מעוצב.
+            </p>
+            <h3>מדוע לבחור בנו?</h3>
+            <ul style="text-align: left; list-style: square; margin: 1rem 2rem;">
+                <li>מבחר רחב של עיצובים מותאמים אישית</li>
+                <li>מחירים נוחים ואטרקטיביים</li>
+                <li>חומרים ידידותיים לסביבה</li>
+                <li>משלוח מהיר לכל הארץ</li>
+                <li>שירות לקוחות אדיב ומקצועי</li>
+            </ul>
+            <p>צרו איתנו קשר עוד היום ותגלו את הדרך החדשה לבטא את עצמכם!</p>
+        </div>
+    </section>
+    <footer>
+        <p>&copy; 2024 חולצות בעיצוב אישי. כל הזכויות שמורות.</p>
+    </footer>
+</body>
+</html>
